@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Jornada de Kauã - Livro Interativo</title>
+    <link rel="stylesheet" href="style-livro.css">
+</head>
+<body>
+
+    <div class="livro-container">
+        <h1 id="titulo-capitulo">Carregando Capítulo...</h1>
+        
+        <div id="texto" class="texto-historia">
+            Carregando história...
+        </div>
+
+        <div id="opcoes" class="opcoes-container"></div>
+
+        <div class="navegacao-paginas">
+            <button id="btn-voltar" class="btn-nav" onclick="voltarPagina()">◄ Voltar Página</button>
+            <span id="pagina-atual" class="numero-pagina">Pág. 1</span>
+            <button id="btn-proxima" class="btn-nav" onclick="proximaPagina()">Próxima Página ►</button>
+        </div>
+    </div>
+
+    <script src="script-livro.js"></script>
+</body>
+</html>
